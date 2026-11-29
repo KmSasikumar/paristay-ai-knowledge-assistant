@@ -1,0 +1,36 @@
+{
+  "name": "paristay-ai-knowledge-assistant",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "expo": "~58.1.0",
+    "expo-document-picker": "^58.0.5",
+    "expo-file-system": "^58.0.15",
+    "expo-router": "~58.0.33",
+    "expo-status-bar": "~58.0.5",
+    "pdfjs-dist": "^4.10.38",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "postinstall": "node scripts/patch-pdfjs.cjs",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test:node": "bash scripts/test-node.sh",
+    "build:mcp": "npm --prefix mcp-server run build",
+    "lint": "expo lint"
+  },
+  "private": true
+}
